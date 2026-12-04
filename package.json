@@ -1,7 +1,7 @@
 {
   "name": "philosophia",
   "productName": "Philosophia",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "A local-first workspace for incremental reading and spaced repetition.",
   "author": "Philosophia contributors",
